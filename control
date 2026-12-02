@@ -1,0 +1,9 @@
+Package: com.lcy.resolutionguard
+Name: ResolutionGuard
+Version: 1.2.4
+Architecture: iphoneos-arm64
+Description: 隐根(RootHide)分辨率守护插件；面板可选本机原生或 iPhone 14 Pro Max 2796×1290。选 14 Pro Max 立即生效；自愈开关开启时，在重启用户空间/注销/刷新桌面等动作后检测，若被还原为原生且所选仍是 14 Pro Max，会再次重设生效；开关关闭则不自动重设。不做后台轮询。
+Maintainer: lcy
+Author: lcy
+Section: Tweaks
+Depends: firmware (>= 15.0), ellekit | mobilesubstrate, preferenceloader

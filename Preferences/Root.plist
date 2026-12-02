@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>items</key>
+	<array>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>运行状态</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSTitleValueCell</string>
+			<key>get</key>
+			<string>bundleVersion:</string>
+			<key>label</key>
+			<string>版本</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSTitleValueCell</string>
+			<key>get</key>
+			<string>currentResolution:</string>
+			<key>label</key>
+			<string>当前分辨率</string>
+		</dict>
+
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>分辨率选择</string>
+			<key>footerText</key>
+			<string>选择 iPhone 14 Pro Max 后立即生效。自愈开关开启时，在重启用户空间、注销、刷新桌面等动作后检测，若被还原为原生且所选仍是 14 Pro Max，会再次重设生效；开关关闭则不自动重设。选择本机原生分辨率则恢复原生、不再守护。</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>key</key>
+			<string>guardEnabled</string>
+			<key>label</key>
+			<string>自愈（被还原后自动重设）</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkListCell</string>
+			<key>detail</key>
+			<string>PSListItemsController</string>
+			<key>default</key>
+			<string>iphone14promax</string>
+			<key>key</key>
+			<string>selection</string>
+			<key>label</key>
+			<string>分辨率预设</string>
+			<key>validTitles</key>
+			<array>
+				<string>本机原生分辨率</string>
+				<string>iPhone 14 Pro Max · 2796×1290</string>
+			</array>
+			<key>validValues</key>
+			<array>
+				<string>original</string>
+				<string>iphone14promax</string>
+			</array>
+		</dict>
+	</array>
+	<key>title</key>
+	<string>分辨率守护</string>
+</dict>
+</plist>
